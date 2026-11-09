@@ -1,6 +1,6 @@
 ---
 title: Moncé-en-Belin
 url: /monce-en-belin/
-latitude: 47.893
-longitude: 0.204
+latitude: 47.894
+longitude: 0.205
 ---
