@@ -1,6 +1,6 @@
 ---
 title: Thorigné sur Dué
 url: /thorigne-sur-due/
-latitude: 48.04
-longitude: 0.537
+latitude: 48.039
+longitude: 0.535
 ---
