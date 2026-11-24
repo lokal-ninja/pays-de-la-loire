@@ -1,6 +1,6 @@
 ---
 title: Gorron
 url: /gorron/
-latitude: 48.411
-longitude: -0.809
+latitude: 48.41
+longitude: -0.812
 ---
