@@ -4,9 +4,10 @@ latitude: 47.46629
 longitude: -0.55668
 postcode: "49100"
 city: Angers
-street: Rue d'Anjou
+street: Rue Anjou
 housenumber: 3B
 phone: ""
-opening_hours: Tu-Sa 09:30-13:00,15:00-19:15; 2026 Nov 11 10:00-13:00; 2026 Dec 21,2026
-    Dec 28 09:30-13:00,15:00-19:15; 2026 Dec 25 off; 2027 Jan 01 off
+opening_hours: Tu-Sa 09:30-13:00,15:00-19:15; 2026 Dec 21,2026 Dec 28 09:30-13:00,15:00-19:15;
+    2026 Dec 24,2026 Dec 31 09:00-13:00,14:00-18:00; 2026 Dec 25 off; 2027 Jan 01
+    off
 website: ""

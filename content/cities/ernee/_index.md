@@ -1,6 +1,6 @@
 ---
 title: Ernée
 url: /ernee/
-latitude: 48.29
-longitude: -0.928
+latitude: 48.297
+longitude: -0.937
 ---

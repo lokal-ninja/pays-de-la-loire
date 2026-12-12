@@ -7,6 +7,7 @@ city: Nort-sur-Erdre
 street: rue de Bretagne
 housenumber: "4"
 phone: ""
-opening_hours: Tu-Sa 09:00-12:00,14:00-19:00; 2026 Nov 11 off; 2026 Dec 24,2026 Dec
-    31 09:00-12:00,14:00-18:00; 2026 Dec 25 off; 2027 Jan 01 off
+opening_hours: Tu-Sa 09:00-12:00,14:00-19:00; 2026 Dec 18 09:00-12:00,14:00-22:00;
+    2026 Dec 24,2026 Dec 31 09:00-12:00,14:00-18:00; 2026 Dec 25 off; 2027 Jan 01
+    off
 website: ""
