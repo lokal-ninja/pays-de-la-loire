@@ -1,6 +1,6 @@
 ---
 title: Mézeray
 url: /mezeray/
-latitude: 47.826
-longitude: -0.017
+latitude: 47.825
+longitude: -0.019
 ---

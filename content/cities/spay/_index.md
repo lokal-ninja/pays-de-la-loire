@@ -1,6 +1,6 @@
 ---
 title: Spay
 url: /spay/
-latitude: 47.924
-longitude: 0.152
+latitude: 47.939
+longitude: 0.17
 ---

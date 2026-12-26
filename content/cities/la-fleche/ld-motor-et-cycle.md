@@ -1,5 +1,5 @@
 ---
-title: "LD MOTOR & CYCLE"
+title: "LD Motor & Cycle"
 url: /la-fleche/ld-motor-et-cycle/
 shop: moto
 ---

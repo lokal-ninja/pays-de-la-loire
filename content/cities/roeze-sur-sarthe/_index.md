@@ -1,6 +1,6 @@
 ---
-title: Roézé-sur-Sarthe
+title: Roëzé-sur-Sarthe
 url: /roeze-sur-sarthe/
-latitude: 47.893
-longitude: 0.068
+latitude: 47.901
+longitude: 0.047
 ---

@@ -1,6 +1,6 @@
 ---
 title: Teloché
 url: /teloche/
-latitude: 47.887
-longitude: 0.269
+latitude: 47.889
+longitude: 0.268
 ---

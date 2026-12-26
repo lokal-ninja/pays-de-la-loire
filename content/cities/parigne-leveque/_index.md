@@ -1,6 +1,6 @@
 ---
-title: Parigné L'Evêque
+title: Parigné l'Eveque
 url: /parigne-leveque/
-latitude: 47.936
-longitude: 0.365
+latitude: 47.94
+longitude: 0.355
 ---
